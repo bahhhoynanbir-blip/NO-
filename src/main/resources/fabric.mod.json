@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "denezoesp",
+  "version": "${version}",
+  "name": "DenezoEsp BETA 4",
+  "description": "Menulu ESP, sus chunk, yer alti base bulucu, free cam, skybox, HUD, Dynamic Island ve daha fazlasi. Sadece istemci.",
+  "authors": [
+    "Denezo"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.denezo.esp.EspClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    {
+      "config": "denezoesp.mixins.json",
+      "environment": "client"
+    },
+    {
+      "config": "denezoesp.viewmodel.mixins.json",
+      "environment": "client"
+    }
+  ]
+}
